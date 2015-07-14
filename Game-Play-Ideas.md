@@ -8,7 +8,8 @@ This page is dedicated to any wacky ideas you might have for Dr. Eric's wild jou
 
 Michael's Ideas
 ---------------
-* An aerial trigger that shuts off gravity when the player collides into it - Useful for puzzle construction
+* Aerial triggers that modify gravity when the player collides into it.
+The triggers could change the direction that gravity points, change the magnitude of the gravitational force, or could shut it off all together. This feature might make some interesting puzzles.
 
 Gavin's Ideas
 -------------
