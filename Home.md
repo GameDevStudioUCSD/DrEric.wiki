@@ -10,3 +10,5 @@ This wiki will allow us to share game play ideas, technical documentation, how-t
 [Link to the Game Design Document](https://docs.google.com/document/d/1jz24ePn0TqWHrYIGEHNVvbFS4Lh7F5NYglCPPlmlRyc/edit?usp=sharing)
 
 [Link to the Game Pitch Slides](https://docs.google.com/presentation/d/1Mf2njEDXy1W9ir9IxZHnrd3s_XtStwffuIayPHmfzGI/edit#slide=id.p)
+
+![Whoa man! Wash you fizi drive me to firenze?](https://lh6.googleusercontent.com/ZPNyGFVjjOZFzvx_AMSSngMb4R15rkJtn5pE94QZngRBuFH-cz7OeS5Vj1bAtHsgRCXQ08OVT4vIrco=w1896-h859)
