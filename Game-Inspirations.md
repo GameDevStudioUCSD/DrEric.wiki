@@ -4,8 +4,11 @@ This page will contain a list of any game ideas that come from pre-existing game
 Worms Armageddon
 ----------------
 [![Worms Armageddon](http://ecx.images-amazon.com/images/I/61rX0a2AwKL._SX425_.jpg)](https://en.wikipedia.org/wiki/Worms_Armageddon)  
+[Wikipedia Article](https://en.wikipedia.org/wiki/Worms_Armageddon)  
+
+[Game play on YouTube](https://www.youtube.com/watch?v=ye3Sc4rWU-8)  
+
 Worms Armageddon is a 2D artillery strategy game where players and computer characters group up in teams to destroy the opposing team. Players move by positioning their worm with the horizontal D-pad keys and aim by pressing the vertical D-pad keys. A crosshair will move while the player aims. When the player has the enemy in their line of fire, he/she holds down a button to attack. The length at which the player holds down this button directly correlates to the magnitude of the force propelling the projectile. 
 
-[Wikipedia Article](https://en.wikipedia.org/wiki/Worms_Armageddon)
-[Game play on YouTube](https://www.youtube.com/watch?v=ye3Sc4rWU-8)
+
 This action of firing the weapon itself seems very applicable to the jumping movement scheme of Dr. Eric. If the player holds the jump button for a short amount of time, then Dr. Eric will make a very short jump. If the player holds the jump button for a long amount of time, then Dr. Eric will make a very long jump. 
