@@ -1,5 +1,7 @@
-This page will contain a list of any game ideas that come from pre-existing games, research, or anything you can dream to link. When editing this page, please be specific as to what feature of the game is applicable to our game next to its link. Pictures are a welcome additive plus to have too.
+This page will contain a list of any game ideas that come from pre-existing games, research, or anything you can dream to link. When editing this page, please be specific as to what feature of the game is applicable to our game next to its link. Pictures are a welcome additive plus to have too.  
 
+### Contents
+1. [[Worms Armageddon|Game-Inspirations#worms-armageddon]]
 
 Worms Armageddon
 ----------------
