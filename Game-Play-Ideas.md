@@ -2,9 +2,9 @@
 This page is dedicated to any wacky ideas you might have for Dr. Eric's wild journey
 
 ### Ideas:
-1. [[Michael's Ideas|Game Play Ideas#Michael's Ideas]]
-2. [[Gavin's Ideas|Game Play Ideas#Gavin's Ideas]]
-3. [[Isabelle's Ideas|Game Play Ideas#Isabelle's Ideas]]
+1. [[Michael's Ideas|Game Play Ideas#michaels Ideas]]
+2. [[Gavin's Ideas|Game Play Ideas#gavins Ideas]]
+3. [[Isabelle's Ideas|Game Play Ideas#isabelles Ideas]]
 
 Michael's Ideas
 ---------------
