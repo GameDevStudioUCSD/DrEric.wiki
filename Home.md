@@ -1,6 +1,6 @@
 Welcome to the DrEric wiki!
 
-This wiki will allow us to share game play ideas, technical documentation, how-to-instructional, and reference links in a centralized location. The wiki itself is still under construction; but, if you have a flair for letting people know what's up, then feel free to edit away!
+This wiki will allow us to share game play ideas, technical documentation, how-to-instructionals, and reference links in a centralized location. The wiki itself is still under construction; but, if you have a flair for letting people know what's up, then feel free to edit away!
 
 ### Contents
 1. [[Game Play Ideas|Game Play Ideas]]
