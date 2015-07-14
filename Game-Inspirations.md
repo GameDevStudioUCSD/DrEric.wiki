@@ -16,7 +16,7 @@ This action of firing the weapon itself seems very applicable to the jumping mov
 
 Google: Deep Dream
 ------------------
-![Ginyu Force](https://lh5.googleusercontent.com/IzWRC3rxvKQD7WIjX3yKB3TSuEfZJolJa5rtNh3_mkEJmwt0dQXJxn3PL_Sff_wEdX2IQXzf4Mmf97U=w1896-h815)  
+![Ginyu Force](http://i.imgur.com/eoaJz6v.jpg)  
 
 [Detailed Blog Post](http://googleresearch.blogspot.com/2015/06/inceptionism-going-deeper-into-neural.html)  
 [Reddit Link with Examples and sublinks to try online](https://www.reddit.com/r/deepdream/comments/3cawxb/what_are_deepdream_images_how_do_i_make_my_own/)  
