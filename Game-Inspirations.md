@@ -1,0 +1,1 @@
+This page will contain a list of any game ideas that come from pre-existing games. When editing this page, please be specific as to what feature of the game is applicable to our game next to its link. Pictures are a welcome additive plus to have too.
