@@ -6,6 +6,7 @@ This page is dedicated to any wacky ideas you might have for Dr. Eric's wild jou
 2. [[Gavin's Ideas|Game Play Ideas#gavins ideas]]
 3. [[Isabelle's Ideas|Game Play Ideas#isabelles ideas]]
 4. [[Mahaela's Ideas|Game Play Ideas#mahaelas ideas]]
+
 Michael's Ideas
 ---------------
 * Aerial triggers that modify gravity when the player collides into it.
