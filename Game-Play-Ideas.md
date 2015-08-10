@@ -5,7 +5,7 @@ This page is dedicated to any wacky ideas you might have for Dr. Eric's wild jou
 1. [[Michael's Ideas|Game Play Ideas#michaels ideas]]
 2. [[Gavin's Ideas|Game Play Ideas#gavins ideas]]
 3. [[Isabelle's Ideas|Game Play Ideas#isabelles ideas]]
-
+4. [[Mahaela's Ideas|Game Play Ideas#mahaelas ideas]]
 Michael's Ideas
 ---------------
 * Aerial triggers that modify gravity when the player collides into it.
@@ -38,3 +38,8 @@ Case 2:  Second case, if player makes it through the 10 min sequence that gets i
 
 #### Other Gameplay things...
 Single player  ||  Can save their progress at any time  ||  I’m not sure how hard this would be but is there a way to add in “Achievement” pop-ups.  Like when their head falls off “You’ve achieved headlessness” or some other funny little tidbits.  ||  Like Gavin says below: fuzzy, amnesia like break scenes in between gameplay that feature advice, random words to think about, or just any random shit  ||  If anyone has a little design they want to see in the game like flying donuts, Nyan cat/Hello Kitty mashups, a version of their own tiny head bouncing around maybe?  ||  Can we make the Dr. Eric head look asian??
+
+Mahaela's Ideas
+---------------
+1. A countdown of some sort to add a bit of stress to the level. It can be a clock countdown called a panic timer and when it reaches zero the doctor dies. We can change a few things in the background of the game a certain milestones of the countdown to show how relaxed or panicked the doctor is. Or the countdown can be in the form of a rising wall of lava
+2. Bad trip zones. parts of some of the platforms could cause adverse effects to the doctor if he passes through them i.e reduced movement speed, panic timer's speed increases, the doctor shrinks. While in the zone, the background changes to something scary. 
