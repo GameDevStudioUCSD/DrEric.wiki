@@ -6,6 +6,7 @@ This page is dedicated to any wacky ideas you might have for Dr. Eric's wild jou
 2. [[Gavin's Ideas|Game Play Ideas#gavins ideas]]
 3. [[Isabelle's Ideas|Game Play Ideas#isabelles ideas]]
 4. [[Mahaela's Ideas|Game Play Ideas#mahaelas ideas]]
+5. [[AnhQuan's Ideas|Game Play Ideas#anhquans ideas]]
 
 Michael's Ideas
 ---------------
@@ -44,3 +45,7 @@ Mahaela's Ideas
 ---------------
 1. A countdown of some sort to add a bit of stress to the level. It can be a clock countdown called a panic timer and when it reaches zero the doctor dies. We can change a few things in the background of the game a certain milestones of the countdown to show how relaxed or panicked the doctor is. Or the countdown can be in the form of a rising wall of lava
 2. Bad trip zones. parts of some of the platforms could cause adverse effects to the doctor if he passes through them i.e reduced movement speed, panic timer's speed increases, the doctor shrinks. While in the zone, the background changes to something scary. 
+
+AnhQuan's Ideas
+---------------
+"Its raining smiley faces!"
