@@ -6,6 +6,7 @@ This wiki will allow us to share game play ideas, technical documentation, how-t
 1. [[Game Play Ideas|Game Play Ideas]]
 2. [[Game Inspirations|Game Inspirations]]
 3. [[Story Ideas|Story Ideas]]
+4. [[Level Design Ideas|Level Design Ideas]]
 
 ### External Documents
 [Link to the Game Design Document](https://docs.google.com/document/d/1jz24ePn0TqWHrYIGEHNVvbFS4Lh7F5NYglCPPlmlRyc/edit?usp=sharing)
