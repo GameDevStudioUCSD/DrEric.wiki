@@ -7,37 +7,37 @@ Feel free to use the provided template or example to help organize your ideas.
 Level Design Idea Template 
 
 #+BEGIN_EXAMPLE
-1. Level name
+- Level name
 
-2. Mood
-    - Adj #1, #2, #3
+- Mood
+    a. Adj #1, #2, #3
 
-3. Music
-    - Genre/type
+- Music
+    a. Genre/type
 
-4. Objects
-    - Static
-        + Object #1
-    - Interactive
-        + Object #1
+- Objects
+    a. Static
+        1. Object #1
+    b. Interactive
+        1. Object #1
 
-5. Extra Info
+- Extra Info
 #+END_EXAMPLE
 
 
 Level: Ice Cream Space 
 #+BEGIN_EXAMPLE
     - Mood
-        +  Happy, excited, upbeat
+        a.  Happy, excited, upbeat
     - Music
-        + Space-themed, adventurous
+        a. Space-themed, adventurous
     - Objects
-        + Static
-            * Cookie Comet
-            * Milky Way Galaxy
-            * Banana Split Planet
-        + Interactive
-            * Dr. Eric’s Head
-            * Squid Launcher
-            * Ice Cream Cannon
+        a. Static
+            1. Cookie Comet
+            2. Milky Way Galaxy
+            3. Banana Split Planet
+        b. Interactive
+            1. Dr. Eric’s Head
+            2. Squid Launcher
+            3. Ice Cream Cannon
 #+END_EXAMPLE
