@@ -7,7 +7,7 @@ Feel free to use the provided template or example to help organize your ideas.
 Level Design Idea Template 
 
 #+BEGIN_EXAMPLE
-- Level name
+Level name
 
 - Mood
     a. Adj #1, #2, #3
