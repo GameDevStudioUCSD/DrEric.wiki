@@ -6,6 +6,7 @@ Feel free to use the provided template or example to help organize your ideas.
 
 Level Design Idea Template 
 
+#+BEGIN_EXAMPLE
 1. Level name
 
 2. Mood
@@ -21,10 +22,11 @@ Level Design Idea Template
         + Object #1
 
 5. Extra Info
+#+END_EXAMPLE
 
 
 Level: Ice Cream Space 
-
+#+BEGIN_EXAMPLE
     - Mood
         +  Happy, excited, upbeat
     - Music
@@ -38,3 +40,4 @@ Level: Ice Cream Space
             * Dr. Eric’s Head
             * Squid Launcher
             * Ice Cream Cannon
+#+END_EXAMPLE
