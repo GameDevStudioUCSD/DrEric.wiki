@@ -1,0 +1,40 @@
+Submit your ideas for a level below.
+
+Feel free to use the provided template or example to help organize your ideas.
+
+
+
+Level Design Idea Template 
+
+1. Level name
+
+2. Mood
+    - Adj #1, #2, #3
+
+3. Music
+    - Genre/type
+
+4. Objects
+    - Static
+        + Object #1
+    - Interactive
+        + Object #1
+
+5. Extra Info
+
+
+Level: Ice Cream Space 
+
+    - Mood
+        +  Happy, excited, upbeat
+    - Music
+        + Space-themed, adventurous
+    - Objects
+        + Static
+            * Cookie Comet
+            * Milky Way Galaxy
+            * Banana Split Planet
+        + Interactive
+            * Dr. Eric’s Head
+            * Squid Launcher
+            * Ice Cream Cannon
