@@ -7,13 +7,13 @@ Git is version control system widely used in both industry and academia that sup
 The following commands are the most frequently used throughout the git workflow:
      
      git clone
-     git status
-     git pull
      git add
-     git rm
      git commit
-     git checkout
+     git status
      git push
+     git pull 
+     git rm
+     git checkout
 
 ### git clone
 This is the first command you will use in git in order to get access to the repository. In each repo is an https clone link that you just copy and past following the command in order to get your own local copy of the files. For example:
@@ -45,6 +45,11 @@ Once you have committed files, you must move those changes to the repository onl
 Since you're working with many other collaborators, you won't be the only one making changes to the main, online repo. This command will update your current repository with all the changes that have been pushed by other collaborators. It's generally a good practice to pull often to keep your project up-to-date and to avoid merge conflicts when your changes contradict others' changes! Like the last few commands, this simply needs:
 
     git pull
+
+### git rm
+If you want to remove something from the repo, use git rm <filename> so the git stops watching it too. For example, to remove some file foo.c:
+
+    git rm foo.c
 
 ### git checkout
 This function does a couple of handy things. For one, it acts as a type of undoing fail-safe if you find out you don't like some of your changes. Say you run git status and see you've modified some file foo that you'd prefer not to keep. Running the following command will return foo to its values from the last commit:
