@@ -16,7 +16,7 @@ The following commands are the most frequently used throughout the git workflow:
      git checkout
 
 ### git clone
-This is the first command you will use in git in order to get access to the repository. In each repo is an https clone link that you just copy and past following the command in order to get your own local copy of the files. For example:
+This is the first command you will use in git in order to get access to the repository. In each repo there is an https clone link that you just copy and past following the command in order to get your own local copy of the files. For example:
 
      git clone https://github.com/GameDevStudioUCSD/DrEric.git
 
