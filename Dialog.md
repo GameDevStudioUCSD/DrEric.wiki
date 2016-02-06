@@ -46,14 +46,15 @@ I apologize it seems to be pollen season, I am sorry you got covered.
 
 ————————————————————Level 7———————————————————
 {hitting the victory sign}
+
 (squid)Ahhh! the old victory company. They used to make sign portal transportation, 
+
 {after the player dies}
-(squid)but I think they moved onto a more modern mechanism.
+
+(squid)but I think they moved onto a more modern system.
 ————————————————————Level 8———————————————————
 
-Tower of doom.  
-Refugees should be in there
+Tower of Ascent. 
 
-{landing in area 1}(Area 1 thingys)Our new overlord, thy will be done, thy overcome the difficulties placed upon us. May you please  save us
-(squid) ignore the prattle
+
 ————————————————————Level 9———————————————————
