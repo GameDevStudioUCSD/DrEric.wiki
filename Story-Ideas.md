@@ -1,1 +1,0 @@
-This page is dedicated to the sharing and improving of story ideas for Dr. Eric's Psychedelic Wonderland.
