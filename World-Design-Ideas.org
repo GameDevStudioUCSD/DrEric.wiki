@@ -52,9 +52,7 @@ World 2: 8-bit Underwater Glitch World
 
 - Objects
     a. Static
-        1. Object #1
+        1. []
     b. Interactive
-        1. Object #1
-
-- Extra Info
+        1. []
 #+END_EXAMPLE
