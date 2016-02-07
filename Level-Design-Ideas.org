@@ -4,10 +4,10 @@ Feel free to use the provided template or example to help organize your ideas.
 
 
 
-Level Design Idea Template 
+World Design Idea Template 
 
 #+BEGIN_EXAMPLE
-Level name
+World Overall Theme
 
 - Mood
     a. Adj #1, #2, #3
@@ -25,7 +25,7 @@ Level name
 #+END_EXAMPLE
 
 
-Level: Ice Cream Space 
+World 1: Ice Cream Space 
 #+BEGIN_EXAMPLE
     - Mood
         a.  Happy, excited, upbeat
@@ -40,4 +40,23 @@ Level: Ice Cream Space
             1. Dr. Eric’s Head
             2. Squid Launcher
             3. Ice Cream Cannon
+#+END_EXAMPLE
+
+World 2: 8-bit Underwater Glitch World
+#+BEGIN_EXAMPLE
+8-bit Underwater Glitch World
+
+- Mood
+    a. []
+
+- Music
+    a. 8-bit underwater
+
+- Objects
+    a. Static
+        1. Object #1
+    b. Interactive
+        1. Object #1
+
+- Extra Info
 #+END_EXAMPLE
