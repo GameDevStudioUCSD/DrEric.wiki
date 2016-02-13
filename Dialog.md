@@ -69,3 +69,5 @@ ram
 cam
 cram
 {hit the switch} THOU HAST 
+
+Well if it isn't the ingredients for my squid puff pastry. Wait....it cannot be!!!! The fabled Ericaschino Cherry Head!!!! the most potent Psychedelic in all of Psychadelphia. As the prophecy foretold. It shall be the crown jewel of the Holy Ice Cream Sunday and complete the Ritual. The Stickiest of the Icky... THE TRIPPIEST OF THE TRIPPY. We will be Unstoppable....She will be unstoppable. I scream, you scream, we all scream for Eric. Now give me your head so that I may have peace Ugah Bugah Bugah
