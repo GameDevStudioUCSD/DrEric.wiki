@@ -32,30 +32,38 @@ right: moving out into the open field: always a winning strategy
 ————————————————————Level 2———————————————————
 Ahh the barnaccannon, an elegant species of the i-scream genus. I would make sure to avoid its excretions. bloop.
 
-{if the player dies and the last dialogue has ended}
+{if the player dies and the last dialogue has ended}//need to implement idk how yet
 I apologize it seems to be pollen season, I am sorry you got covered. bloop.
 
 ————————————————————Level 3———————————————————
+{enter}I got rejected from my bun buns! I will love you instead! (barnacannon)
+{hit the key}Please bring me to my love! The great lock of love!
+{hit the gate after hitting the key} We are together again!
 
 ————————————————————Level 4———————————————————
-
+{hit the starter for the timer} Quick! The timer is going down! Make the shot! Make the shot! bzzzt.
+{do not get in on time} Huh, I guess you're not quite cutout for the big leauges yet. Oh well, I guess I'll just let you go on. bzzzt.
 
 ————————————————————Level 5———————————————————
-
+{enter level}The candy consortium dominates the business of travel between levels. bloop. 
+{enter second place} I wonder if we will see any signs of their involvement around here? bloop.
+{hit nearby the sign} The old Consortiom used Victory signs to travel the different levels. bloop.
+{hit sign} The new consortium uses new methods like portals for travel. As well as death. bloop.
 ————————————————————Level 6———————————————————
 
 ————————————————————Level 7———————————————————
-{hitting the victory sign}
 
-(squid)Ahhh! the old victory company. They used to make sign portal transportation, 
-
-{after the player dies}
-
-(squid)but I think they moved onto a more modern system.
 ————————————————————Level 8———————————————————
 
 Tower of Ascent. 
-
+{enter} The Malt Ball Matriarchy makes their presence known here. bloop.
+{first area} ALLO! Do you want a malt?
+{second area} GEORGE GET THE KIDS OUT!
+{third area} GEORGE IT'S HERE NOW WE NEED TO RUN! THE HEAD IS HERE AGAIN!
+{fifth area} GEORGE YOU FREAKING SLOW FAILURE!
+{sixth area} THE WORLD IS ENDING!
+{seventh area} you need to leave. you need to leave. no. you need to leave. no you need to leave. the monarchy is displeased with your foolishness. you need to leave. you need to leave. prince hubert will comes with his malty enrichment and enrich your head. you need to leave. you need leave.
+{sky area} Tim remember to right dialog.
 
 ————————————————————Level 9———————————————————
 
