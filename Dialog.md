@@ -50,7 +50,11 @@ I apologize it seems to be pollen season, I am sorry you got covered. bloop.
 {hit nearby the sign} The old Consortiom used Victory signs to travel the different levels. bloop.
 {hit sign} The new consortium uses new methods like portals for travel. As well as death. bloop.
 ————————————————————Level 6———————————————————
-
+{hit the snek 1} Ouch! That hurt! You better not hit me (2) more times!
+{snek calms down} "I'm calming down now. Don't hit me again."
+{snek gets hit again} Ouch! That hurt! You better not hit me (2) more times!
+{snek gets hit again} Stop that! You better not hit me (1) more time(s)!
+{snek leaves after 4 times} That's it! You've hit me a total of (3) times! I'm leaving!
 ————————————————————Level 7———————————————————
 {enter the level} nb-----.I doing here? Why can I not move my legs? What is that above me? What was the rainb-----.(dr eric)
 ————————————————————Level 8———————————————————
