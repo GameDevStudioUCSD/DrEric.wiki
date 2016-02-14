@@ -73,7 +73,7 @@ Tower of Ascent.
 
 ——————————————————BOSS LEVEL——————————————————
 {enter da leve}FOOL YOU DO NOT HAVE THE STAMINA TO FACE MY MACHINE!
-THOU DOES NOT HAVE THE POWERS OF RAMING DANGLING OBJECTS THAT I DO!
+THOU DOES NOT HAVE THE POWERS OF RAMING DANGLING OBJECTS THAT I DO!THE MATRON WILL BE PLEASED WITH ME!
 Spam
 lamb
 damn
@@ -82,4 +82,4 @@ cam
 cram
 {hit the switch} THOU HAST 
 
-Well if it isn't the ingredients for my squid puff pastry. Wait....it cannot be!!!! The fabled Ericaschino Cherry Head!!!! the most potent Cherry in all of Creamland. As the prophecy foretold. It shall be the crown jewel of the Holy Ice Cream Sunday and complete the ultimate Ritual. The Stickiest of the Icky... THE TRIPPIEST OF THE TRIPPY. We will be Unstoppable....She will be unstoppable. I will scoop and lick you atop the might Icecreamburb...To The Cone. I will scream, you will scream, we shall all scream for Eric Sherbert. Now give me your head so that I may have peace. Its ice creamy time!!! Ugah Bugah Bugah
+Well if it isn't the ingredients for my squid puff pastry. Wait....it cannot be!!!! The fabled Ericaschino Cherry Head!!!! the most potent Cherry in all of Creamland. As the prophecy foretold. It shall be the crown jewel of the Holy Ice Cream Sunday and complete the ultimate Ritual. The Stickiest of the Icky... THE TRIPPIEST OF THE TRIPPY. We will be Unstoppable....She will be unstoppable. I will scoop and lick you atop the might Icecreamburb...To The Cone. I will scream, you will scream, we shall all scream for Eric Sherbert. Now give me your head so that I may have peace. Its ice creamy time!!! Ugah Bugah Bugah(shorten dis darien)
