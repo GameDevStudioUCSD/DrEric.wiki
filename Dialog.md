@@ -11,7 +11,6 @@ text box that takes response
 you,squid: Iam am indeed currently connected to your mind. I am one of 
 
 hair: I am sorry misterric, we needed to replace your fine toupe with the new squid-integration kit tm.
-penis: sorry it seems that I am required to be your tool for the foreseeable future. bloop.
 
 
 each direction gives a text response.
