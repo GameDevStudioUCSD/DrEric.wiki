@@ -85,4 +85,4 @@ cram
 
 ————————————————————Level 1———————————————————
 
-Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the flowers around, we harness their potential for manipulating maturation and ager.
+{Enter the level} Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the flowers around, we harness their potential for manipulating maturation and age.
