@@ -80,5 +80,9 @@ ram
 cam
 cram
 {hit the switch} THOU HAST ))
+—————————————————————————————————————————————————————WORLD 2————————————————————————————————————————————————
+————————————————————Staging area?———————————————————
 
-((Well if it isn't the ingredients for my squid puff pastry. Wait....it cannot be!!!! The fabled Ericaschino Cherry Head!!!! the most potent Cherry in all of Creamland. As the prophecy foretold. It shall be the crown jewel of the Holy Ice Cream Sunday and complete the ultimate Ritual. The Stickiest of the Icky... THE TRIPPIEST OF THE TRIPPY. We will be Unstoppable....She will be unstoppable. I will scoop and lick you atop the might Icecreamburb...To The Cone. I will scream, you will scream, we shall all scream for Eric Sherbert. Now give me your head so that I may have peace. Its ice creamy time!!! Ugah Bugah Bugah((shorten dis darien)))
+————————————————————Level 1———————————————————
+
+Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the flowers around, we harness their potential for manipulating maturation and ager.
