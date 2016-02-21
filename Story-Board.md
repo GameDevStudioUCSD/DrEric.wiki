@@ -13,3 +13,44 @@ From this point, the game transitions into a tutorial to get the player accustom
 [To be updated]
 
 
+
+### Limitations of Mechanics and ability to give Story and atmosphere out
+
+Great difficulty in changing what the levels are.
+Limited ability to dispense information(dialogue needs to be fast),
+ art asset asynchronus
+Only really moving character is your own. 
+No dialogue trees/game is linear
+
+### Ways to overcome this
+
+Every piece of dialogue the squid gives out has secon d meaning second play-through
+
+### "Stories" that occur through mechanics
+
+Dieing and respawning.(need to figure out what it is)
+
+Your only motion is through the squid
+
+The squid is always trying to connect to your head
+
+Platforms floating (only in world 1?)
+
+
+__________________________World 1_________________________
+The barnacannons shooting out ice cream
+
+The walls are made of something that looks like candy/sweets
+
+Gummy bears are set in a different physics
+
+
+
+### Ideas for story given the above
+
+Every piece of dialogue the squid gives out has secon d meaning second play-through
+
+
+### Mechanics that might be useful
+
+Scripted movement: ( throughout the entire game the main version of agency is movement), having movement and thus angency taken away forcefully would allow for a very important moment and idea to be conveyed.
