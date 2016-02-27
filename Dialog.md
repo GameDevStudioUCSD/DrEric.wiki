@@ -85,4 +85,10 @@ cram
 
 ————————————————————Level 1———————————————————
 
-{Enter the level} Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the flowers around, we harness their potential for manipulating maturation and age.
+{Enter the level} Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the foods around here, we 
+{Tree hit the one on the right}
+OOOOh no sugar we are not letting you get through. No oh We are using these waters now.
+{Start 
+————————————————————Level 2———————————————————
+————————————————————Level 3———————————————————
+{}
