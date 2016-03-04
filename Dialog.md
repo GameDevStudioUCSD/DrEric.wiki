@@ -86,23 +86,23 @@ cram
 ————————————————————Level 1———————————————————
 
 {Enter the level} Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the foods around here, we 
-{Tree hit the one on the right}
-Bikini Tree:
-Sorry sweetie. I can't let you through here.
-Squidley:
-It appears we cannot cross through here Dr. Eric. Perhaps we should explore around for an alternative path.
-{Tree hit after trying to jump over it}
-Bikini Tree:
-I TOLD YOU ALREADY. I CAN'T LET YOU THROUGH.
-Squidley:
-It appears we cannot cross through here Dr. Eric. Perhaps we should explore around for an alternative path.
-{Transitions to Past}
-Squidley:
-AHHH!!!
-Prehistoric Squidley:
-Good evening sir. My name is Squiddington. I detected your presence through my psionic tentacles. How may I serve you today?
-...
-What year is it? It's 400 million years Before Christ of course. What a silly question!
-————————————————————Level 2———————————————————
-————————————————————Level 3———————————————————
+{Tree hit the one on the right}  
+Bikini Tree:  
+Sorry sweetie. I can't let you through here.  
+Squidley:  
+It appears we cannot cross through here Dr. Eric. Perhaps we should explore around for an alternative path.  
+{Tree hit after trying to jump over it}  
+Bikini Tree:  
+I TOLD YOU ALREADY. I CAN'T LET YOU THROUGH.  
+Squidley:  
+It appears we cannot cross through here Dr. Eric. Perhaps we should explore around for an alternative path.  
+{Transitions to Past}  
+Squidley:  
+AHHH!!!  
+Prehistoric Squidley:  
+Good evening sir. My name is Squiddington. I detected your presence through my psionic tentacles. How may I serve you today?  
+...  
+What year is it? It's 400 million years Before Christ of course. What a silly question!  
+————————————————————Level 2———————————————————  
+————————————————————Level 3———————————————————  
 {}
