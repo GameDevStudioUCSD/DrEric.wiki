@@ -83,9 +83,9 @@ cram
 —————————————————————————————————————————————————————WORLD 2————————————————————————————————————————————————
 ————————————————————Staging area?———————————————————
 
-————————————————————Level 1: Time Introduction———————————————————
+————————————————————Level 1: Time Introduction—————————————————
 
-{Enter the level} Aaaah it seems we have entered the spawning pools of my people. Keep an eye on the foods around here.  
+{Enter the level} Aaaah it seems we have entered the spawning pools of my people.  
 {Tree hit the one on the right}  
 Bikini Tree:  
 Sorry sweetie. I can't let you through here.  
@@ -103,14 +103,14 @@ Prehistoric Squidley:
 Good evening sir. My name is Squiddington. I detected your presence through my psionic tentacles. How may I serve you today?  
 ...  
 What year is it? It's 400 million years Before Christ of course. What a silly question!  
-————————————————————Level 2: Tree Growth———————————————————  
+————————————————————Level 2: Tree Growth———————————————————
 Squiddington:  
 When one is lost, he should look to the skies for guidance.
-————————————————————Level 3: Waterfall———————————————————  
-————————————————————Level 4: Up and Away!———————————————————  
-————————————————————Level 5: Fishmen———————————————————  
-————————————————————Level 6: Paradox Gate———————————————————  
-————————————————————Level 7: ———————————————————  
-————————————————————Level 8: ———————————————————  
-————————————————————Level 9: ———————————————————  
-————————————————————Level 10: Boss———————————————————  
+————————————————————Level 3: Waterfall———————————————————
+————————————————————Level 4: Up and Away!———————————————————
+————————————————————Level 5: Fishmen———————————————————
+————————————————————Level 6: Paradox Gate———————————————————
+————————————————————Level 7: ———————————————————
+————————————————————Level 8: ———————————————————
+————————————————————Level 9: ———————————————————
+————————————————————Level 10: Boss———————————————————
