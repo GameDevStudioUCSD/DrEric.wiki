@@ -123,5 +123,10 @@ Squiddington:
 Hmm... I seem to be suffering from a case of deja vu. Perhaps we've forgotten to do something.  
 ————————————————————Level 7: ———————————————————
 ————————————————————Level 8: ———————————————————
-————————————————————Level 9: ———————————————————
+————————————————————Level 9: Chase———————————————————
+{On Level Start}
+Mr. Martin:
+COME BACK HERE YOU THIEF!
+Squidley:
+If you go deep enough underwater, you won't float back up again!
 ————————————————————Level 10: Boss———————————————————
