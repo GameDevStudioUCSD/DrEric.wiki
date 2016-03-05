@@ -50,6 +50,8 @@ Gummy bears are set in a different physics
 
 Every piece of dialogue the squid gives out has secon d meaning second play-through
 
+Please give me some more.
+
 
 ### Mechanics that might be useful
 
