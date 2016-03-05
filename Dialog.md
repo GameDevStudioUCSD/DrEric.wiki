@@ -102,14 +102,25 @@ AHHH!!!
 Prehistoric Squidley:  
 Good evening sir. My name is Squiddington. I detected your presence through my psionic tentacles. How may I serve you today?  
 ...  
-What year is it? It's 400 million years Before Christ of course. What a silly question!  
+What year is it? It's 400 million years BC of course. What a silly question!  
 ————————————————————Level 2: Tree Growth———————————————————
-Squiddington:  
-When one is lost, he should look to the skies for guidance.
+{On Level Start}
+Trunk Tree 1:  
+Yo dude! You've got a swirly rainbow thing on your head! Radical dude!  
+Trunk Tree 2:  
+Aww for real bro? That's serious sick.  
+{In Past After Passing Trunk Sapling}  
+Bro. Don't push me.  
 ————————————————————Level 3: Waterfall———————————————————
 ————————————————————Level 4: Up and Away!———————————————————
 ————————————————————Level 5: Fishmen———————————————————
+{On Level Start}  
+Squiddington:
+We seem to have encountered a hostile civilization that is blocking our path... You should talk to them.  
 ————————————————————Level 6: Paradox Gate———————————————————
+{On Level Start}
+Squiddington:  
+Hmm... I seem to be suffering from a case of deja vu. Perhaps we've forgotten to do something.  
 ————————————————————Level 7: ———————————————————
 ————————————————————Level 8: ———————————————————
 ————————————————————Level 9: ———————————————————
