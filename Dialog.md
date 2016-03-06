@@ -31,17 +31,23 @@ right: moving out into the open field: always a winning strategy
 
 {Enterance dialog}
 a. Are you lost? you seem to have gotten rather extremly lost in the uniness. I can offer you my services as an escort
+
 b. Doctor Eric, It seems that you have taken a rather wrong turn. I have been charged with escorting you around the multi-swirls. Unfortunately, I can read your mind - so just give me an indication of the direction you want to move or any other matters that are currently pressing on your mind. I reccomend trying to get into the pipeline to your left.
+
 c. sub foainf eubo insjb foin. Sorry, excuse me, the translator was not quite working properly. Let's get headed over to the swirl over there to the left.
 
 {first gummy bear}
 a. (I have no mouth and I must scream)
+
 b. The gummy bears provide a vital service in allining biologics to their prefferred gravitational plane.
+
 c. Hey, You took my juju! I wanted to be upside down!
 
 ————————————————————Level 2———————————————————
 a. Ahh the barnaccannon, an elegant species of the i-scream genus. I would make sure to avoid its excretions. bloop.
+
 b. That swirl is the pipeline between the different realms of my kind. Unfortunatly by traveling you may encounter unpleasantry's like the barnacannon here.
+
 c. Avoid the cream of the barnacannon, it messes up the 
 
 {if the player dies and the last dialogue has ended}//need to implement idk how yet
@@ -49,24 +55,36 @@ I apologize it seems to be pollen season, I am sorry you got covered. bloop.
 
 ————————————————————Level 3———————————————————
 {enter}I got rejected from my bun buns! I will love you instead! (barnacannon)
+
 {hit the key}Please bring me to my love! The great lock of love!
+
 {hit the gate after hitting the key} We are together again!
 
 ————————————————————Level 4———————————————————
 {hit the starter for the timer} Quick! The timer is going down! Make the shot! Make the shot! bzzzt.
+
 {do not get in on time} Huh, I guess you're not quite cutout for the big leauges yet. Oh well, I guess I'll just let you go on. bzzzt.
 
 ————————————————————Level 5———————————————————
 {enter level}The candy consortium dominates the business of travel between levels. bloop. 
+
 {enter second place} I wonder if we will see any signs of their involvement around here? bloop.
+
 {hit nearby the sign} The old Consortiom used Victory signs to travel the different levels. bloop.
+
 {hit sign} The new consortium uses new methods like portals for travel. As well as death. bloop.
+
 ————————————————————Level 6———————————————————
 {hit the snek 1} Ouch! That hurt! You better not hit me (2) more times!
+
 {snek calms down} "I'm calming down now. Don't hit me again."
+
 {snek gets hit again} Ouch! That hurt! You better not hit me (2) more times!
+
 {snek gets hit again} Stop that! You better not hit me (1) more time(s)!
+
 {snek leaves after 4 times} That's it! You've hit me a total of (3) times! I'm leaving!
+
 ————————————————————Level 7———————————————————
 {enter the level} nb-----.I doing here? Why can I not move my legs? What is that above me? What was the rainb-----.(dr eric)
 ————————————————————Level 8———————————————————
