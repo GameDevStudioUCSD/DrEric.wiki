@@ -28,8 +28,21 @@ right: moving out into the open field: always a winning strategy
 ————————————————————Level 1———————————————————
 -For now though we should focus on how
 -I have the ability to transport you around. Our matron has charged me with (jetting you)? around just make sure to select and set out a path! (squid)
+
+{Enterance dialog}
+a. Are you lost? you seem to have gotten rather extremly lost in the uniness. I can offer you my services as an escort
+b. Doctor Eric, It seems that you have taken a rather wrong turn. I have been charged with escorting you around the multi-swirls. Unfortunately, I can read your mind - so just give me an indication of the direction you want to move or any other matters that are currently pressing on your mind. I reccomend trying to get into the pipeline to your left.
+c. sub foainf eubo insjb foin. Sorry, excuse me, the translator was not quite working properly. Let's get headed over to the swirl over there to the left.
+
+{first gummy bear}
+a. (I have no mouth and I must scream)
+b. The gummy bears provide a vital service in allining biologics to their prefferred gravitational plane.
+c. Hey, You took my juju! I wanted to be upside down!
+
 ————————————————————Level 2———————————————————
-Ahh the barnaccannon, an elegant species of the i-scream genus. I would make sure to avoid its excretions. bloop.
+a. Ahh the barnaccannon, an elegant species of the i-scream genus. I would make sure to avoid its excretions. bloop.
+b. That swirl is the pipeline between the different realms of my kind. Unfortunatly by traveling you may encounter unpleasantry's like the barnacannon here.
+c. Avoid the cream of the barnacannon, it messes up the 
 
 {if the player dies and the last dialogue has ended}//need to implement idk how yet
 I apologize it seems to be pollen season, I am sorry you got covered. bloop.
@@ -86,6 +99,7 @@ cram
 ————————————————————Level 1: Time Introduction—————————————————
 
 {Enter the level} Aaaah it seems we have entered the spawning pools of my people.  
+
 {Tree hit the one on the right}  
 Bikini Tree:  
 Sorry sweetie. I can't let you through here.  
@@ -99,29 +113,47 @@ It appears we cannot cross through here Dr. Eric. Perhaps we should explore arou
 {Transitions to Past}  
 Squidley:  
 AHHH!!!  
+
 Prehistoric Squidley:  
-Good evening sir. My name is Squiddington. I detected your presence through my psionic tentacles. How may I serve you today?  
+Good evening sir. My name is Squiddington. I detected your presence through my psionic tentacles. How may I serve you today?
+  
 ...  
-What year is it? It's 400 million years BC of course. What a silly question!  
+What year is it? It's 400 million years BC of course. What a silly question! 
+ 
 ————————————————————Level 2: Tree Growth———————————————————
 {On Level Start}
 Trunk Tree 1:  
-Yo dude! You've got a swirly rainbow thing on your head! Radical dude!  
+a. Yo dude! You've got a swirly rainbow thing on your head! Radical dude!  
+
+b. hey I got a real head for problems man. I tend to leaf my it up to my head!
+
+c. dude, can you give me a head massage?
+
 Trunk Tree 2:  
-Aww for real bro? That's serious sick.  
+Aww for real bro? That's serious sick. 
+ 
 {In Past After Passing Trunk Sapling}  
-Bro. Don't push me.  
+a. Bro. Don't push me.  
+
+b. Bro. Don't push me. I get big after such issues.
+
+c. Bro, can you scratch my back? Gettin a little bit irratating there.
 ————————————————————Level 3: Waterfall———————————————————
 ————————————————————Level 4: Up and Away!———————————————————
 ————————————————————Level 5: Fishmen———————————————————
 {On Level Start}  
 Squiddington:
-We seem to have encountered a hostile civilization that is blocking our path... You should talk to them.  
-————————————————————Level 6: Paradox Gate———————————————————
+a. We seem to have encountered a hostile civilization that is blocking our path... You should talk to them.  
+b. We seem to have encountered a hostile civilization that is blocking our path... Commence Negotiations!
+c. Those brutes have managed to block off the pipe out of here! would you mind unclogging this waste?
+ ————————————————————Level 6: Paradox Gate———————————————————
 {On Level Start}
 Squiddington:  
-Hmm... I seem to be suffering from a case of deja vu. Perhaps we've forgotten to do something.  
+a. Hmm... I seem to be suffering from a case of deja vu. Perhaps we've forgotten to do something.  
+b. The time streams are getting wacky, I hope we can leave here without too much issue.
+c. It is rather conveinient that that gate is open. Hey does anyone notice a messed up causality?
 ————————————————————Level 7: ———————————————————
+
 ————————————————————Level 8: ———————————————————
 ————————————————————Level 9: Chase———————————————————
 {On Level Start}  
