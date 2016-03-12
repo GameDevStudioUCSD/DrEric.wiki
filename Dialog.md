@@ -50,15 +50,19 @@ b. That swirl is the pipeline between the different realms of my kind. Unfortuna
 
 c. Avoid the cream of the barnacannon, it messes up the 
 
+d. Avoid the cannon shots, it will kill you.
+
 {if the player dies and the last dialogue has ended}//need to implement idk how yet
 I apologize it seems to be pollen season, I am sorry you got covered. bloop.
 
 ————————————————————Level 3———————————————————
 {enter}I got rejected from my bun buns! I will love you instead! (barnacannon)
 
-{hit the key}Please bring me to my love! The great lock of love!
+a. {hit the key}Please bring me to my love! The great lock of love!
+b. I am a key, bring me to the lock, it will let you win the level.
 
-{hit the gate after hitting the key} We are together again!
+a. {hit the gate after hitting the key} We are together again!
+b. You win the level. YAY!
 
 ————————————————————Level 4———————————————————
 {hit the starter for the timer} Quick! The timer is going down! Make the shot! Make the shot! bzzzt.
@@ -66,13 +70,17 @@ I apologize it seems to be pollen season, I am sorry you got covered. bloop.
 {do not get in on time} Huh, I guess you're not quite cutout for the big leauges yet. Oh well, I guess I'll just let you go on. bzzzt.
 
 ————————————————————Level 5———————————————————
-{enter level}The candy consortium dominates the business of travel between levels. bloop. 
+a. {enter level}The candy consortium dominates the business of travel between levels. bloop. 
+b. Sometimes levels will lie to you.
 
-{enter second place} I wonder if we will see any signs of their involvement around here? bloop.
+a. {enter second place} I wonder if we will see any signs of their involvement around here? bloop.
+b. Jump to the left.
 
 {hit nearby the sign} The old Consortiom used Victory signs to travel the different levels. bloop.
+b. This sign will kil you, haha
 
 {hit sign} The new consortium uses new methods like portals for travel. As well as death. bloop.
+b. You die haha
 
 ————————————————————Level 6———————————————————
 {hit the snek 1} Ouch! That hurt! You better not hit me (2) more times!
@@ -87,6 +95,8 @@ I apologize it seems to be pollen season, I am sorry you got covered. bloop.
 
 ————————————————————Level 7———————————————————
 {enter the level} nb-----.I doing here? Why can I not move my legs? What is that above me? What was the rainb-----.(dr eric)
+
+a. First go to the left, then hit the gummy then try and aim using the ring to avoid hitting the spiny spike death.
 
 ————————————————————Level 8———————————————————
 
