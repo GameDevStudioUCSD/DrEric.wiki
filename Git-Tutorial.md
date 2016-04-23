@@ -52,7 +52,7 @@ If you want to remove something from the repo, use git rm <filename> so the git 
     git rm foo.c
 
 ### git checkout
-This function does a couple of handy things. For one, it acts as a type of undoing fail-safe if you find out you don't like some of your changes. Say you run git status and see you've modified some file foo that you'd prefer not to keep. Running the following command will return foo to its values from the last commit:
+This command does a couple of handy things. For one, it acts as a type of undoing fail-safe if you find out you don't like some of your changes. Say you run git status and see you've modified some file foo that you'd prefer not to keep. Running the following command will return foo to its values from the last commit:
 
      git checkout foo
 
